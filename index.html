@@ -1,0 +1,1163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牦户又肥又厚_高原牦牛生活影像_牧区纪录短片合集</title>
+<meta name="description" content="牦户又肥又厚是一个聚焦高原牦牛牧户生活的视频品牌，收录牧场四季纪录、牦牛膘情观察、酥油与毛毡手作、牧民口述档案等条目，适合纪录片爱好者与高原旅行者按主题检索观看。">
+<meta name="keywords" content="高原牧区纪录,牦牛膘情观察,牧民口述档案,酥油手作,牧场四季影像">
+<style>
+:root{
+  --ink:#1c1a17;
+  --ink-2:#3d3833;
+  --ink-3:#6b625a;
+  --paper:#f7f3ec;
+  --paper-2:#efe8dd;
+  --panel:#fffdf9;
+  --line:#ddd2c3;
+  --line-2:#c9bba7;
+  --brand:#6d4a2b;
+  --brand-2:#96703f;
+  --accent:#b3541e;
+  --accent-2:#d98a3c;
+  --moss:#57653f;
+  --radius:14px;
+  --radius-s:8px;
+  --shadow:0 2px 0 rgba(0,0,0,.04),0 12px 28px -18px rgba(60,40,20,.45);
+  --font:"Noto Serif SC","Songti SC",Georgia,"Microsoft YaHei",serif;
+  --font-sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --stick:112px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-sans);
+  font-size:15.5px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:var(--font);font-weight:700;line-height:1.3;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer}
+
+/* ===== 吸顶公告条 + 页头 ===== */
+.stickwrap{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,var(--brand) 0%,#7d5730 55%,var(--brand-2) 100%);
+  color:#f6ecdc;
+  font-size:13px;
+  letter-spacing:.02em;
+}
+.notice-in{
+  max-width:1320px;margin:0 auto;padding:8px 20px;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+}
+.notice b{color:#ffd9a8;font-weight:700}
+.notice .dot{width:6px;height:6px;border-radius:50%;background:#ffcb85;flex:none;box-shadow:0 0 0 3px rgba(255,203,133,.25)}
+.notice .sep{opacity:.45}
+header.site{
+  background:rgba(247,243,236,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:1320px;margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{width:38px;height:38px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt strong{font-family:var(--font);font-size:19px;letter-spacing:.04em;color:var(--brand)}
+.brand-txt span{font-size:10.5px;letter-spacing:.22em;color:var(--ink-3);text-transform:uppercase}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+nav.main a{
+  font-size:14px;padding:6px 11px;border-radius:999px;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--paper-2);color:var(--brand);outline:none}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{
+  display:flex;align-items:center;gap:7px;background:var(--panel);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px;
+}
+.search input{
+  border:0;background:transparent;outline:none;width:150px;font-size:13.5px;color:var(--ink);
+  font-family:var(--font-sans);
+}
+.search input::placeholder{color:#a39788}
+.search svg{width:15px;height:15px;flex:none;color:var(--ink-3)}
+.btn-ghost{
+  border:1px solid var(--line-2);background:transparent;border-radius:999px;
+  padding:7px 15px;font-size:13.5px;color:var(--brand);white-space:nowrap;
+  transition:background .18s,border-color .18s;
+}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--paper-2);border-color:var(--brand-2);outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ===== 容器 & 三栏 ===== */
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;
+  grid-template-columns:178px minmax(0,1fr) 258px;
+  gap:26px;
+  padding:26px 0 10px;
+  align-items:start;
+}
+section[id],div[id].anchor{scroll-margin-top:var(--stick)}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 320px at 82% -40%,rgba(179,84,30,.13),transparent 70%),
+    radial-gradient(700px 300px at 8% 120%,rgba(87,101,63,.14),transparent 70%),
+    var(--paper);
+}
+.hero-in{
+  max-width:1320px;margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  gap:36px;align-items:center;
+}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:14px;
+}
+.hero-copy .eyebrow::before{content:"";width:26px;height:2px;background:var(--accent-2)}
+h1{
+  font-size:clamp(34px,4.6vw,56px);
+  letter-spacing:.02em;color:var(--ink);margin-bottom:6px;
+}
+.hero-sub{
+  font-family:var(--font);font-size:16.5px;color:var(--brand);margin-bottom:16px;letter-spacing:.06em;
+}
+.hero-desc{color:var(--ink-2);max-width:40em;font-size:15px}
+.hero-cta{display:flex;gap:11px;flex-wrap:wrap;margin-top:22px}
+.btn-solid{
+  background:var(--brand);color:#fdf7ee;border:1px solid var(--brand);
+  padding:10px 20px;border-radius:999px;font-size:14px;
+  transition:background .18s,transform .18s;
+}
+.btn-solid:hover,.btn-solid:focus-visible{background:#573a20;transform:translateY(-1px)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;padding-top:18px;border-top:1px dashed var(--line-2)}
+.hero-stats div strong{display:block;font-family:var(--font);font-size:22px;color:var(--brand)}
+.hero-stats div span{font-size:12px;color:var(--ink-3);letter-spacing:.04em}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* ===== 左频道栏 ===== */
+.side{border-top:2px solid var(--brand);background:var(--panel);border-radius:0 0 var(--radius) var(--radius);padding:14px 12px;box-shadow:var(--shadow)}
+.side h2{
+  font-size:12px;letter-spacing:.2em;color:var(--ink-3);text-transform:uppercase;
+  font-family:var(--font-sans);font-weight:600;margin-bottom:10px;padding-left:4px;
+}
+.chan{display:flex;flex-direction:column;gap:1px}
+.chan a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:14px;padding:7px 9px;border-radius:var(--radius-s);color:var(--ink-2);
+  transition:background .15s,color .15s;
+}
+.chan a span{font-size:11px;color:#b3a493;font-variant-numeric:tabular-nums}
+.chan a:hover,.chan a:focus-visible{background:var(--paper-2);color:var(--brand);outline:none}
+.side-note{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:12px;color:var(--ink-3);line-height:1.7}
+
+/* ===== 右辅助栏 ===== */
+.aside{display:flex;flex-direction:column;gap:20px}
+.card-side{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 13px;box-shadow:var(--shadow)}
+.card-side h2{
+  font-size:13.5px;font-family:var(--font);color:var(--brand);margin-bottom:11px;
+  display:flex;align-items:center;gap:8px;
+}
+.card-side h2::before{content:"";width:3px;height:14px;background:var(--accent-2);border-radius:2px}
+.rank li{display:flex;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px;line-height:1.55}
+.rank li:last-child{border-bottom:0;padding-bottom:0}
+.rank .no{
+  font-family:var(--font);font-size:14px;color:var(--brand-2);width:18px;flex:none;
+  font-variant-numeric:tabular-nums;
+}
+.rank .no.top{color:var(--accent);font-weight:700}
+.rank .meta{display:block;font-size:11.5px;color:var(--ink-3);margin-top:1px}
+.upd li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px;line-height:1.55}
+.upd li:last-child{border-bottom:0;padding-bottom:0}
+.upd b{display:block;font-weight:600;color:var(--ink);font-size:13.5px}
+.upd time{font-size:11.5px;color:var(--accent);font-variant-numeric:tabular-nums}
+.tagcloud{display:flex;flex-wrap:wrap;gap:6px}
+.tagcloud a{
+  font-size:12.5px;padding:3px 10px;border-radius:999px;background:var(--paper-2);
+  color:var(--ink-2);border:1px solid transparent;transition:.15s;
+}
+.tagcloud a:hover,.tagcloud a:focus-visible{background:var(--panel);border-color:var(--line-2);color:var(--brand)}
+
+/* ===== 主内容区通用 ===== */
+.main{display:flex;flex-direction:column;gap:30px;min-width:0}
+.block{min-width:0}
+.block-head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.block-head h2{
+  font-size:22px;color:var(--ink);letter-spacing:.01em;
+}
+.block-head h2 em{font-style:normal;color:var(--brand-2)}
+.block-head .lead{font-size:13.5px;color:var(--ink-3);margin-bottom:3px}
+.block-head .more{margin-left:auto;font-size:13px;color:var(--brand-2);white-space:nowrap}
+.block-head .more:hover{color:var(--accent)}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px;box-shadow:var(--shadow);
+}
+.overview p{color:var(--ink-2);font-size:15px;margin-bottom:12px}
+.overview p:last-child{margin-bottom:0}
+.overview .kw{color:var(--brand);font-weight:600}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.fcard{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s,border-color .2s;
+}
+.fcard:hover{transform:translateY(-3px);border-color:var(--line-2)}
+.fcard .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.fcard .thumb img{width:100%;height:100%;object-fit:cover}
+.fcard .kind{
+  position:absolute;left:9px;top:9px;background:rgba(28,26,23,.78);color:#f8efe1;
+  font-size:11px;padding:2px 9px;border-radius:999px;letter-spacing:.04em;
+  backdrop-filter:blur(4px);
+}
+.fcard .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.fcard h3{font-size:15.5px;color:var(--ink);line-height:1.45}
+.fcard .desc{font-size:13px;color:var(--ink-3);line-height:1.65;flex:1}
+.fcard .tags{display:flex;flex-wrap:wrap;gap:5px}
+.fcard .tags span{font-size:11px;color:var(--brand-2);background:var(--paper-2);padding:1px 8px;border-radius:999px}
+.fcard .foot{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px}
+.fcard .foot b{color:var(--accent);font-family:var(--font);font-size:13px;font-variant-numeric:tabular-nums}
+
+/* 最新更新列表 */
+.updlist{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.updlist li{
+  display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:14px;align-items:baseline;
+  padding:11px 18px;border-bottom:1px solid var(--line);font-size:14px;
+}
+.updlist li:last-child{border-bottom:0}
+.updlist time{font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.updlist b{font-weight:600;color:var(--ink)}
+.updlist span{color:var(--ink-3);font-size:13px}
+.updlist .pill{font-size:11px;color:var(--moss);border:1px solid #cfd6bf;background:#f2f4ec;padding:1px 8px;border-radius:999px;white-space:nowrap}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 14px;display:flex;flex-direction:column;gap:3px;
+  transition:border-color .18s,background .18s,transform .18s;
+}
+.cat:hover,.cat:focus-visible{border-color:var(--brand-2);background:#fff;transform:translateY(-2px);outline:none}
+.cat b{font-size:14.5px;font-family:var(--font);color:var(--brand)}
+.cat span{font-size:11.5px;color:var(--ink-3)}
+
+/* 深度解析 */
+.deep{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 30px;box-shadow:var(--shadow)}
+.deep p{color:var(--ink-2);margin-bottom:13px;font-size:15px}
+.deep h3{
+  font-size:17.5px;color:var(--brand);margin:24px 0 10px;padding-left:12px;
+  border-left:3px solid var(--accent-2);
+}
+.deep h3:first-of-type{margin-top:6px}
+.deep ul{margin:0 0 14px;display:flex;flex-direction:column;gap:7px}
+.deep ul li{position:relative;padding-left:17px;font-size:14.5px;color:var(--ink-2)}
+.deep ul li::before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:2px;background:var(--accent-2);opacity:.7}
+.deep .callout{
+  background:linear-gradient(180deg,#fdf7ee,#faf1e2);border:1px solid #ecdcc4;border-left:3px solid var(--accent);
+  border-radius:0 var(--radius-s) var(--radius-s) 0;padding:13px 16px;font-size:14px;color:#5c4526;margin:16px 0 4px;
+}
+
+/* 体验指南 steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;counter-reset:s}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 17px 15px;position:relative;counter-increment:s;box-shadow:var(--shadow);
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);
+  font-family:var(--font);font-size:26px;color:var(--accent-2);opacity:.55;
+  display:block;line-height:1;margin-bottom:8px;letter-spacing:.04em;
+}
+.step h3{font-size:15px;color:var(--ink);margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--ink-3);line-height:1.7}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden;
+}
+.faq summary{
+  padding:13px 17px;font-size:14.5px;font-family:var(--font);color:var(--ink);cursor:pointer;
+  display:flex;align-items:center;gap:10px;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"+";flex:none;width:18px;height:18px;line-height:16px;text-align:center;
+  border:1px solid var(--line-2);border-radius:50%;color:var(--brand-2);font-size:14px;transition:.2s;
+}
+.faq details[open] summary::before{content:"–";background:var(--brand);color:#fff;border-color:var(--brand)}
+.faq details[open] summary{background:#fdfaf4}
+.faq .ans{padding:0 17px 15px 45px;font-size:14px;color:var(--ink-2);line-height:1.75}
+
+/* 用户评论 */
+.cmts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:13px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 15px;font-size:13.5px;color:var(--ink-2);display:flex;flex-direction:column;gap:7px;
+}
+.cmt .who{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--ink-3)}
+.cmt .av{
+  width:24px;height:24px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:11px;color:#fff;font-family:var(--font);
+}
+.cmt .who b{color:var(--brand);font-weight:600;font-size:13px}
+.cmt .who time{margin-left:auto;font-size:11px;color:#a99c8c;font-variant-numeric:tabular-nums}
+.cmt p{line-height:1.7}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:15px}
+.nitem{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+}
+.nitem img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.nitem .nb{padding:12px 15px 14px;display:flex;flex-direction:column;gap:6px}
+.nitem time{font-size:11.5px;color:var(--accent);font-variant-numeric:tabular-nums}
+.nitem h3{font-size:15px;line-height:1.45;color:var(--ink)}
+.nitem p{font-size:13px;color:var(--ink-3);line-height:1.65}
+
+/* 相关推荐标签索引 */
+.relbox{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.relbox .tagcloud a{background:#f6efe4;border:1px solid #e6d9c5;font-size:13px;padding:5px 13px}
+.relbox .tagcloud a:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent-2),var(--line))}
+.tl{position:relative;padding:0 0 18px}
+.tl:last-child{padding-bottom:0}
+.tl::before{
+  content:"";position:absolute;left:-21px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--accent-2);
+}
+.tl time{font-size:12px;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.03em}
+.tl b{display:block;font-family:var(--font);font-size:15px;color:var(--ink);margin:2px 0 3px}
+.tl p{font-size:13.5px;color:var(--ink-3);line-height:1.7}
+
+/* 搜索结果提示 */
+.no-result{
+  display:none;padding:16px 18px;background:#fdf3e6;border:1px dashed var(--accent-2);
+  border-radius:var(--radius-s);color:#7a5320;font-size:14px;
+}
+.no-result.on{display:block}
+.hide{display:none !important}
+
+/* ===== 页尾 ===== */
+footer.site{
+  margin-top:34px;background:#241f1a;color:#d9cdbd;border-top:3px solid var(--brand-2);
+}
+.foot-in{
+  max-width:1320px;margin:0 auto;padding:38px 20px 22px;
+  display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:30px;
+}
+.foot-brand .brand-txt strong{color:#f0dcc0}
+.foot-brand .brand-txt span{color:#8d7f6f}
+.foot-brand p{font-size:13px;color:#a2937f;line-height:1.8;margin-top:12px;max-width:24em}
+footer h4{font-size:13px;letter-spacing:.12em;color:#f0dcc0;font-family:var(--font-sans);margin-bottom:11px;font-weight:600}
+footer .fcol a{display:block;font-size:13px;color:#a89a88;padding:3px 0;transition:color .15s}
+footer .fcol a:hover,footer .fcol a:focus-visible{color:#f0dcc0;outline:none}
+.foot-bottom{
+  border-top:1px solid #3a332b;max-width:1320px;margin:0 auto;padding:14px 20px 20px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#8a7c6b;
+}
+.foot-bottom p{max-width:62em;line-height:1.7}
+
+/* ===== 响应式 ===== */
+@media (max-width:1080px){
+  .layout{grid-template-columns:170px minmax(0,1fr)}
+  .aside{grid-column:1 / -1;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .hero-in{grid-template-columns:1fr;gap:26px}
+  .hero-art{order:-1}
+}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr;gap:24px}
+  .side{order:2}
+  .side .chan{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .side .chan a{border:1px solid var(--line);border-radius:999px;font-size:13px;padding:5px 12px}
+  .side .chan a span{display:none}
+  .main{order:1}
+  .side-note{display:none}
+  .aside{order:3}
+  .foot-in{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--stick:104px}
+  .head-in{flex-wrap:wrap;gap:10px;padding:10px 14px}
+  .head-tools{margin-left:0;width:100%}
+  .search{flex:1}
+  .search input{width:100%}
+  nav.main{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;margin-left:0}
+  nav.main a{white-space:nowrap}
+  .wrap{padding:0 14px}
+  .hero-in{padding:26px 14px 30px}
+  .notice-in{font-size:12px;padding:7px 14px;gap:8px}
+  .updlist li{grid-template-columns:64px minmax(0,1fr);gap:10px;padding:10px 14px}
+  .updlist .pill{grid-column:2;justify-self:start}
+  .deep{padding:20px 17px}
+  .overview{padding:17px 16px}
+  .foot-in{grid-template-columns:1fr;padding:28px 16px 16px;gap:22px}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .fcard h3{font-size:14.5px}
+  .cats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stickwrap">
+  <div class="notice">
+    <div class="notice-in">
+      <span class="dot" aria-hidden="true"></span>
+      <span><b>本周新增 11 条影像</b>：冬季牧道转场 4 条、牦牛膘情观察日记 3 条、酥油手作实录 2 条、口述档案 2 条</span>
+      <span class="sep" aria-hidden="true">|</span>
+      <span>11 月 24 日上线《雪线之下：冬牧场第 1 集》</span>
+      <span class="sep" aria-hidden="true">|</span>
+      <span>12 月「高原冬牧」专题开始征稿</span>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="head-in">
+      <a class="brand" href="/#top" aria-label="牦户又肥又厚 首页">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#6d4a2b"/>
+          <path d="M12 30c0-7 4.6-12 11-12s11 5 11 12" fill="none" stroke="#f0dcc0" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M9 18c2.4-4 5-6 7.6-6.6M39 18c-2.4-4-5-6-7.6-6.6" fill="none" stroke="#d98a3c" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="19" cy="27" r="1.7" fill="#f0dcc0"/>
+          <circle cx="29" cy="27" r="1.7" fill="#f0dcc0"/>
+          <path d="M22 33.5c1.4 1 2.8 1 4 0" fill="none" stroke="#f0dcc0" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-txt">
+          <strong>牦户又肥又厚</strong>
+          <span>Yak Herders · Plateau Archive</span>
+        </span>
+      </a>
+
+      <nav class="main" aria-label="主题导航">
+        <a href="/#overview">牧区概览</a>
+        <a href="/#featured">精选影像</a>
+        <a href="/#updates">最新更新</a>
+        <a href="/#cats">分类入口</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">观看路径</a>
+        <a href="/#faq">常见问答</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6" stroke-linecap="round"/></svg>
+          <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索条目</label>
+          <input id="q" type="search" placeholder="搜索条目 / 类型 / 牧区" autocomplete="off">
+        </div>
+        <button class="btn-ghost" type="button" id="subBtn">订阅牧讯</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- ================= 首屏 ================= -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow">高原牧区影像档案</span>
+      <h1>牦户又肥又厚</h1>
+      <p class="hero-sub">从一头牛的膘情，看一整年的牧道与风雪</p>
+      <p class="hero-desc">把镜头交给青藏高原的牧户：冬季转场的脚印、夏牧场牦牛的脊背厚度、酥油桶里的第一道油花、老牧民口述的雪灾与春荒。所有条目按牧场四季、膘情观察、手作技艺、口述档案四条线索归档，可逐条检索观看。</p>
+      <div class="hero-cta">
+        <a class="btn-solid" href="/#featured">查看精选影像</a>
+        <a class="btn-ghost" href="/#updates">今日更新条目</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>486</strong><span>条影像档案</span></div>
+        <div><strong>41</strong><span>位牧户口述者</span></div>
+        <div><strong>4 季</strong><span>牧场周期覆盖</span></div>
+        <div><strong>11 月</strong><span>本期新增 11 条</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <svg viewBox="0 0 560 420" role="img" aria-label="高原牧场与牦牛群的插画构图">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f2e2c6"/>
+            <stop offset="55%" stop-color="#f7f3ec"/>
+            <stop offset="100%" stop-color="#efe8dd"/>
+          </linearGradient>
+          <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8b7a63"/>
+            <stop offset="100%" stop-color="#cfc1ab"/>
+          </linearGradient>
+          <linearGradient id="mtn2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#6f5f4b"/>
+            <stop offset="100%" stop-color="#b8a892"/>
+          </linearGradient>
+        </defs>
+        <rect width="560" height="420" fill="url(#sky)"/>
+        <circle cx="432" cy="96" r="42" fill="#e8b878" opacity=".55"/>
+        <path d="M0 208 L96 118 L172 190 L246 126 L330 206 L412 140 L500 210 L560 176 L560 420 L0 420 Z" fill="url(#mtn)" opacity=".85"/>
+        <path d="M0 258 L84 196 L156 252 L238 200 L322 262 L404 208 L488 266 L560 232 L560 420 L0 420 Z" fill="url(#mtn2)" opacity=".9"/>
+        <path d="M0 320 Q140 296 280 318 T560 306 L560 420 L0 420 Z" fill="#e5d7c1"/>
+        <path d="M0 348 Q120 330 260 350 T560 338 L560 420 L0 420 Z" fill="#d8c7ad"/>
+        <!-- 牦牛群 -->
+        <g fill="#3d3833">
+          <g transform="translate(120,318)">
+            <ellipse cx="0" cy="0" rx="42" ry="21"/>
+            <path d="M-40 -6 q-10 -18 4 -26 q8 12 2 26" />
+            <rect x="-24" y="16" width="7" height="20" rx="3"/>
+            <rect x="6" y="16" width="7" height="20" rx="3"/>
+            <circle cx="-42" cy="-2" r="12"/>
+            <path d="M-50 -12 q-10 -10 -14 -2" stroke="#3d3833" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <path d="M-34 -12 q10 -10 14 -2" stroke="#3d3833" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(258,340) scale(.82)">
+            <ellipse cx="0" cy="0" rx="42" ry="21"/>
+            <rect x="-24" y="16" width="7" height="20" rx="3"/>
+            <rect x="6" y="16" width="7" height="20" rx="3"/>
+            <circle cx="-42" cy="-2" r="12"/>
+            <path d="M-50 -12 q-10 -10 -14 -2" stroke="#3d3833" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <path d="M-34 -12 q10 -10 14 -2" stroke="#3d3833" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(392,306) scale(.68)">
+            <ellipse cx="0" cy="0" rx="42" ry="21"/>
+            <rect x="-24" y="16" width="7" height="20" rx="3"/>
+            <rect x="6" y="16" width="7" height="20" rx="3"/>
+            <circle cx="-42" cy="-2" r="12"/>
+            <path d="M-50 -12 q-10 -10 -14 -2" stroke="#3d3833" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <path d="M-34 -12 q10 -10 14 -2" stroke="#3d3833" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </g>
+        </g>
+        <!-- 牧人 -->
+        <g transform="translate(214,300)">
+          <circle cx="0" cy="-30" r="9" fill="#b3541e"/>
+          <path d="M0 -21 q10 8 12 22 l-24 0 q2 -14 12 -22" fill="#57653f"/>
+          <rect x="-9" y="1" width="6" height="18" rx="3" fill="#3d3833"/>
+          <rect x="3" y="1" width="6" height="18" rx="3" fill="#3d3833"/>
+        </g>
+        <!-- 围栏与经幡线 -->
+        <g stroke="#96703f" stroke-width="2.5" stroke-linecap="round" opacity=".8">
+          <path d="M0 300 L70 292"/><path d="M470 288 L560 296"/>
+        </g>
+        <g opacity=".9">
+          <path d="M40 76 L520 76" stroke="#96703f" stroke-width="1.6"/>
+          <g>
+            <path d="M80 76 l0 26 l30 0 z" fill="#b3541e" opacity=".8"/>
+            <path d="M150 76 l0 26 l30 0 z" fill="#57653f" opacity=".8"/>
+            <path d="M220 76 l0 26 l30 0 z" fill="#d98a3c" opacity=".8"/>
+            <path d="M290 76 l0 26 l30 0 z" fill="#6d4a2b" opacity=".8"/>
+            <path d="M360 76 l0 26 l30 0 z" fill="#96703f" opacity=".8"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 三栏主体 ================= -->
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side" id="channels" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <div class="chan">
+        <a href="/#updates">冬季转场影像 <span>64</span></a>
+        <a href="/#featured">牦牛膘情观察 <span>58</span></a>
+        <a href="/#featured">夏牧场放牧日记 <span>72</span></a>
+        <a href="/#featured">酥油与奶食手作 <span>41</span></a>
+        <a href="/#featured">牛毛毡与绳具 <span>29</span></a>
+        <a href="/#faq">牧民口述档案 <span>41</span></a>
+        <a href="/#deep">雪灾与春荒记录 <span>22</span></a>
+        <a href="/#news">牧道与草场规则 <span>35</span></a>
+        <a href="/#cats">儿童与牧区教育 <span>18</span></a>
+        <a href="/#guide">高原旅行与补给 <span>26</span></a>
+      </div>
+      <p class="side-note">共 10 个常设频道，486 条影像按牧场四季归档。冬季条目每 3 天更新一次，其余频道每两周更新。</p>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main">
+
+      <!-- 1 概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>高原牧区影像的四个方向</h2>
+          <span class="lead">先弄清楚这一领域在看什么</span>
+        </div>
+        <div class="overview">
+          <p>牧区影像并非只有雪山与牛群的空镜。真正被反复观看的内容，大致落在四个方向上：一是<span class="kw">牧场四季</span>，包括春季接羔、夏季上高山牧场、秋季抓膘、冬季转场，每个季节的镜头语言和拍摄难点都不一样；二是<span class="kw">膘情观察</span>，牧人判断一头牦牛值不值钱、能不能过冬，看的是脊背厚度、肋部圆润度、毛色与步态，这些细节构成了大量可逐帧讨论的画面；三是<span class="kw">手作技艺</span>，打酥油、晒奶渣、捻牛毛绳、擀毡，动作顺序本身就是一套知识；四是<span class="kw">口述档案</span>，老牧民讲雪灾、讲迁徙路线、讲草场边界怎么谈，语言信息密度远高于画面。</p>
+          <p>当前值得关注的几条线索：2026 年 11 月中旬完成摄制的《雪线之下》冬牧系列，首次用固定机位记录了一个牧点连续 21 天的转场准备；《膘情日记》第三季把镜头对准同一群牛的秋季抓膘全过程，可以对照出不同海拔草场的差异；酥油手作的条目在今年明显增多，出现了木桶与皮囊两种打法的对照实录。旅拍类内容也在增长，但多数停留在公路与垭口，缺少对牧户日常的完整交代。</p>
+          <p>如果你第一次接触这个方向，建议从冬季转场和膘情观察两类入手：前者画面张力强、节奏清楚，后者信息密度高、便于反复比对。手作与口述两类更适合在有具体问题时按需检索，比如想了解酥油为什么会有季节性色差，或者草场纠纷通常怎么协商解决。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选 -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <h2>精选影像 <em>12 条</em></h2>
+          <span class="lead">按牧场四季与技艺线索挑选</span>
+          <a class="more" href="/#updates">查看全部更新 →</a>
+        </div>
+        <div class="cards" id="cardGrid">
+
+          <article class="fcard" data-key="雪线之下 冬牧场 转场">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-xueshan01/400/300" width="400" height="300" loading="lazy" alt="雪线之下冬牧场转场镜头">
+              <span class="kind">纪录长片</span>
+            </div>
+            <div class="body">
+              <h3>雪线之下：冬牧场 第 1 集</h3>
+              <p class="desc">跟随一户人家把 87 头牦牛从夏牧场迁往冬窝子，全程 42 公里，记录出发前的捆驮与夜宿点的选择依据。</p>
+              <div class="tags"><span>冬季转场</span><span>海拔 4300 米</span><span>21 天跟拍</span></div>
+              <div class="foot"><span>11-24 上线</span><b>9.2</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="膘情 日记 抓膘 牦牛">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-biaoqing02/400/300" width="400" height="300" loading="lazy" alt="膘情日记秋日牦牛脊背特写">
+              <span class="kind">观察系列</span>
+            </div>
+            <div class="body">
+              <h3>膘情日记 第三季：秋季抓膘第 14 天</h3>
+              <p class="desc">同一群 23 头牛在第 14 天的脊背厚度复测，讲解如何从肋部轮廓判断能否撑过一月大雪。</p>
+              <div class="tags"><span>牦牛膘情</span><span>秋季抓膘</span><span>体况评分</span></div>
+              <div class="foot"><span>11-22 更新</span><b>8.8</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="酥油 手作 木桶 打酥油">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-suyou03/400/300" width="400" height="300" loading="lazy" alt="木桶打酥油手作实录">
+              <span class="kind">技艺实录</span>
+            </div>
+            <div class="body">
+              <h3>木桶打酥油：从奶到油的四十分钟</h3>
+              <p class="desc">完整记录木桶打法的 200 次上下抽打，说明奶温、酸度与出油率的关系，含皮囊打法对照片段。</p>
+              <div class="tags"><span>酥油手作</span><span>奶食技艺</span><span>出油率</span></div>
+              <div class="foot"><span>11-20 更新</span><b>9.0</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="口述 档案 雪灾 老牧民">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-koushu04/400/300" width="400" height="300" loading="lazy" alt="老牧民口述雪灾往事">
+              <span class="kind">口述档案</span>
+            </div>
+            <div class="body">
+              <h3>口述档案 017：1985 年那场雪</h3>
+              <p class="desc">74 岁的才让讲当年雪灾里如何靠提前下移牧点保住七成牲畜，附带当年的迁移路线手绘图。</p>
+              <div class="tags"><span>牧民口述</span><span>雪灾记忆</span><span>迁移路线</span></div>
+              <div class="foot"><span>11-18 上线</span><b>9.4</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="牛毛毡 擀毡 绳具">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-zhan05/400/300" width="400" height="300" loading="lazy" alt="牛毛毡擀制过程">
+              <span class="kind">技艺实录</span>
+            </div>
+            <div class="body">
+              <h3>牛毛毡：三遍擀压与晾晒时机</h3>
+              <p class="desc">从剪毛、弹毛到三次擀压，讲清楚为什么牛毛毡比羊毛毡更耐潮，以及高原晾晒需要几天。</p>
+              <div class="tags"><span>牛毛毡</span><span>擀毡工艺</span><span>防潮</span></div>
+              <div class="foot"><span>11-15 更新</span><b>8.6</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="夏牧场 放牧 日记 高山">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-xiamu06/400/300" width="400" height="300" loading="lazy" alt="夏牧场放牧日记高山草甸">
+              <span class="kind">生活日记</span>
+            </div>
+            <div class="body">
+              <h3>夏牧场上山第七天：草甸与水源</h3>
+              <p class="desc">记录海拔 4600 米夏季牧点的水源分布与轮牧节奏，解释为什么牛群每天要换三个方位。</p>
+              <div class="tags"><span>夏牧场</span><span>轮牧节奏</span><span>水源分布</span></div>
+              <div class="foot"><span>11-12 更新</span><b>8.5</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="接羔 春季 产仔">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-jiegao07/400/300" width="400" height="300" loading="lazy" alt="春季接羔夜间守护">
+              <span class="kind">季节纪录</span>
+            </div>
+            <div class="body">
+              <h3>春季接羔：三个夜班的守候</h3>
+              <p class="desc">母牛产仔集中在凌晨，记录牧户轮班守夜、判断难产的几个信号，以及初生小牛的保温处理。</p>
+              <div class="tags"><span>春季接羔</span><span>产仔护理</span><span>夜间轮班</span></div>
+              <div class="foot"><span>11-08 更新</span><b>8.9</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="奶渣 晒制 奶食">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-naizha08/400/300" width="400" height="300" loading="lazy" alt="奶渣晒制与翻面">
+              <span class="kind">技艺实录</span>
+            </div>
+            <div class="body">
+              <h3>奶渣晒制：翻面时间与风的关系</h3>
+              <p class="desc">奶渣晒到第几天开始翻面，风向对干裂的影响，以及如何用指压判断含水量是否达标。</p>
+              <div class="tags"><span>奶渣晒制</span><span>奶食技艺</span><span>含水量</span></div>
+              <div class="foot"><span>11-06 更新</span><b>8.3</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="草场 边界 协商 规则">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-caochang09/400/300" width="400" height="300" loading="lazy" alt="草场边界协商现场">
+              <span class="kind">规则观察</span>
+            </div>
+            <div class="body">
+              <h3>草场边界怎么谈：一次春季协商实录</h3>
+              <p class="desc">两个牧点因转场通道起争议，记录协商中的证据、中间人与最终约定的通行时段。</p>
+              <div class="tags"><span>草场规则</span><span>转场通道</span><span>协商</span></div>
+              <div class="foot"><span>11-03 更新</span><b>8.7</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="牛毛绳 捻绳 用具">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-niunao10/400/300" width="400" height="300" loading="lazy" alt="牛毛绳捻制细节">
+              <span class="kind">技艺实录</span>
+            </div>
+            <div class="body">
+              <h3>牛毛绳：捻度与承重的实测</h3>
+              <p class="desc">三股与四股牛毛绳在承重测试中的差别，捻度松紧如何影响绑驮时的打结稳定性。</p>
+              <div class="tags"><span>牛毛绳</span><span>捻度</span><span>绑驮用具</span></div>
+              <div class="foot"><span>10-30 更新</span><b>8.2</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="牧区 儿童 上学 教育">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-xuexiao11/400/300" width="400" height="300" loading="lazy" alt="牧区儿童冬季上学路">
+              <span class="kind">生活日记</span>
+            </div>
+            <div class="body">
+              <h3>牧区上学路：冬季摩托接送的一个月</h3>
+              <p class="desc">冬季牧点离寄宿点 28 公里，家长轮值接送，记录结冰路段的通行判断与时间成本。</p>
+              <div class="tags"><span>牧区教育</span><span>寄宿点</span><span>冬季通行</span></div>
+              <div class="foot"><span>10-27 更新</span><b>8.4</b></div>
+            </div>
+          </article>
+
+          <article class="fcard" data-key="冬窝子 棚圈 保温">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/yak-pengquan12/400/300" width="400" height="300" loading="lazy" alt="冬窝子棚圈修缮">
+              <span class="kind">季节纪录</span>
+            </div>
+            <div class="body">
+              <h3>冬窝子修缮：棚圈挡风墙的五处加固</h3>
+              <p class="desc">入冬前必须处理的五个薄弱点，含牛粪砌墙与帆布加固的取舍，以及风向对开口朝向的影响。</p>
+              <div class="tags"><span>冬窝子</span><span>棚圈保温</span><span>挡风墙</span></div>
+              <div class="foot"><span>10-25 更新</span><b>8.6</b></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="no-result" id="noResult">没有匹配的条目，试试“转场”“膘情”“酥油”或“口述”。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>最新更新 <em>11 条</em></h2>
+          <span class="lead">截至 2026-11-25 的条目动态</span>
+        </div>
+        <ul class="updlist" id="updList">
+          <li><time>今天 09:30</time><span><b>《雪线之下：冬牧场》第 2 集</b>已上线，本集记录夜宿点的选位与牛群围拢方式。</span><span class="pill">新上线</span></li>
+          <li><time>今天 08:10</time><span><b>膘情日记 第三季</b>补更秋季第 15 天复测数据，含三头体况下降个体的处置建议。</span><span class="pill">补更</span></li>
+          <li><time>昨天 21:10</time><span><b>木桶打酥油</b>新增皮囊打法对照片段，标注两种方法的出油率差异。</span><span class="pill">新增片段</span></li>
+          <li><time>11 月 24 日</time><span><b>口述档案 018</b>发布，讲述 1997 年春荒时如何靠提前宰杀控制损失。</span><span class="pill">新上线</span></li>
+          <li><time>11 月 23 日</time><span><b>草场边界协商实录</b>补充后续：约定通行时段已执行满一个转场季。</span><span class="pill">跟进</span></li>
+          <li><time>11 月 22 日</time><span><b>牛毛绳捻度实测</b>开放下载承重数据表，含三股与四股共 12 组样本。</span><span class="pill">资料开放</span></li>
+          <li><time>11 月 21 日</time><span><b>春季接羔</b>条目完成字幕校订，补充初生小牛保温的三档温度说明。</span><span class="pill">校订</span></li>
+          <li><time>11 月 20 日</time><span><b>奶渣晒制</b>新增风向对照段落，说明西北风与静风条件下的翻面差异。</span><span class="pill">新增片段</span></li>
+          <li><time>11 月 18 日</time><span>「高原冬牧」专题开始征稿，优先收录 12 月至次年 2 月的转场与棚圈素材。</span><span class="pill">征稿</span></li>
+          <li><time>11 月 16 日</time><span><b>夏牧场上山第七天</b>补充水源分布图，标注三处季节性泉眼的位置。</span><span class="pill">资料开放</span></li>
+          <li><time>11 月 14 日</time><span><b>牧区上学路</b>新增结冰路段通行判断片段，含摩托车防滑链安装演示。</span><span class="pill">新增片段</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-head">
+          <h2>分类入口 <em>8 类</em></h2>
+          <span class="lead">按你关心的具体类别进入</span>
+        </div>
+        <div class="cats">
+          <a class="cat" href="/#updates"><b>冬季转场</b><span>牧道选择、夜宿点、捆驮</span></a>
+          <a class="cat" href="/#featured"><b>牦牛膘情</b><span>体况评分、抓膘、过冬判断</span></a>
+          <a class="cat" href="/#featured"><b>酥油手作</b><span>木桶与皮囊打法、出油率</span></a>
+          <a class="cat" href="/#featured"><b>牛毛毡与绳具</b><span>擀毡、捻绳、绑驮用具</span></a>
+          <a class="cat" href="/#faq"><b>牧民口述</b><span>雪灾、春荒、迁徙记忆</span></a>
+          <a class="cat" href="/#deep"><b>草场规则</b><span>边界协商、轮牧约定</span></a>
+          <a class="cat" href="/#news"><b>牧区教育</b><span>寄宿点、上学路、冬季通行</span></a>
+          <a class="cat" href="/#guide"><b>高原旅行</b><span>补给点、路况、拍摄季节</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2>深度解析</h2>
+          <span class="lead">怎么判断一条牧区影像值不值得看</span>
+        </div>
+        <div class="deep">
+          <p>牧区题材看上去门槛低，实际上信息真伪的差别极大。同样一段转场画面，有的只拍到了人和牛在雪里走，有的能让你看清楚驮包怎么捆、为什么这个坡要绕行、牛群在哪个位置会自然收拢。判断一条内容是否值得投入时间，可以从拍摄周期、信息颗粒度、口述可靠性三个维度拆开看。牦户又肥又厚这个品牌在归档时也基本沿用这三条标准，因此条目之间的质量差异会比较明显。</p>
+
+          <h3>一、先看拍摄周期，不看画面漂亮程度</h3>
+          <p>牧区生活的节奏以周和月为单位。真正的转场准备从出发前一周就开始了：检查驮具、修补棚圈、把体力弱的牛单独标注。只拍出发当天的内容，往往看不到这些前置动作，也就无法解释画面里为什么某些牛走在队伍中间。</p>
+          <ul>
+            <li>单条内容标注“跟拍 3 天以上”的，通常能拍到一次完整决策过程；</li>
+            <li>标注“季节全程”的条目，适合对照同一群牛在不同月份的状态变化；</li>
+            <li>只写“某日拍摄”的短片段，更适合当氛围素材，不宜当作判断依据。</li>
+          </ul>
+
+          <h3>二、膘情判断看哪些具体指标</h3>
+          <p>牧人评牛，很少用“胖”或“瘦”这种笼统说法。实际会看四个位置：脊背两侧是否还能摸到明显骨棱、肋部在侧光下的圆润度、尾根两侧的凹陷深浅、以及毛色是否发暗起糙。这四项在不同海拔和季节的权重并不一样，秋季抓膘期更看肋部，冬季则更看脊背和尾根。</p>
+          <ul>
+            <li><strong>脊背厚度</strong>：手掌平压脊背两侧，能感到明显阻力说明脂肪层尚可；</li>
+            <li><strong>肋部轮廓</strong>：侧光下三根以上肋骨清晰可见，通常意味着需要补饲；</li>
+            <li><strong>尾根凹陷</strong>：凹陷深且边缘硬，是过冬风险较高的信号；</li>
+            <li><strong>步态与毛色</strong>：走路拖沓、毛色发暗起糙，往往先于体重变化出现。</li>
+          </ul>
+          <div class="callout">对照观看时，建议把同一群牛在 9 月、11 月、次年 1 月三个时间点的镜头连起来看，单帧截图很容易误判，连续画面里的体态变化更可靠。</div>
+
+          <h3>三、手作类内容的关键是顺序，不是成品</h3>
+          <p>打酥油、擀毡、捻绳这三类内容，最有价值的部分是动作顺序与等待时机。以木桶打酥油为例，奶温偏低出油慢、偏高则油质松散，抽打频率与停顿节奏直接影响出油率。很多短片只拍成品切块的特写，看起来漂亮，但学不到任何可操作的信息。</p>
+          <p>牛毛毡同理。三次擀压之间的间隔、每次加水的量、晾晒时避开正午强光的理由，这些细节决定成品是否耐潮。判断一条手作内容是否扎实，可以看它有没有交代失败案例——擀裂的毡、捻松的绳，往往比成功品信息量更大。</p>
+
+          <h3>四、口述档案要交叉核对</h3>
+          <p>老牧民对雪灾、春荒、迁徙路线的记忆通常细节丰富，但具体年份和牲畜数量容易有偏差。比较可靠的做法是把口述与其他材料交叉：同一事件的多个口述者、当年的路线手绘图、以及后续条目里提到的结果。牦户又肥又厚收录的口述档案一般会标注讲述者年龄、录制时间与是否经过二次核对，观看时可以留意这些标注。</p>
+          <ul>
+            <li>优先看有多位讲述者相互印证的条目；</li>
+            <li>注意讲述者当时的年龄与身份，牧主、放牧人、兽医的视角差别很大；</li>
+            <li>涉及具体数字时，把它当作量级参考，而不是精确统计。</li>
+          </ul>
+
+          <h3>五、草场规则类内容的阅读方式</h3>
+          <p>边界协商、轮牧约定这类内容看起来枯燥，但对理解牧区运行方式最有用。一次协商通常涉及证据（历史使用记录）、中间人（双方都认可的第三方）、以及可执行的约定（通行时段、牲畜数量上限）。看这类内容时，重点不在谁对谁错，而在约定如何落地、违约后怎么处理。</p>
+        </div>
+      </section>
+
+      <!-- 6 观看路径 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>观看路径</h2>
+          <span class="lead">第一次接触，按这个顺序看更省时间</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h3>先看一条完整的季节纪录</h3>
+            <p>选《雪线之下：冬牧场》或《春季接羔》，先建立对牧区一年节奏的整体印象，再进入细节条目。</p>
+          </div>
+          <div class="step">
+            <h3>再挑一类技艺看完整流程</h3>
+            <p>酥油、奶渣、牛毛毡任选其一，重点看动作顺序与等待时机，不要只看成品特写。</p>
+          </div>
+          <div class="step">
+            <h3>用膘情条目做对照练习</h3>
+            <p>把同一群牛不同月份的镜头连起来看，练习从脊背、肋部、尾根判断体况，比单看讲解更有效。</p>
+          </div>
+          <div class="step">
+            <h3>最后入口述与规则类</h3>
+            <p>当你有具体疑问——比如雪灾怎么应对、边界怎么谈——再按关键词检索口述档案与草场规则条目。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>常见问答</h2>
+          <span class="lead">关于牧区影像与牦牛饲养的六个问题</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>冬季转场一般几天完成，为什么要选在特定时间出发？</summary>
+            <div class="ans">视距离而定，常见 30 至 60 公里需要 2 到 4 天。出发时间通常卡在连续晴好天气的开头，避开降雪窗口，同时要让牛群在抵达冬窝子后还有几天适应期，所以不会拖到雪最大的时候才走。</div>
+          </details>
+          <details>
+            <summary>牦牛膘情的判断标准通常是什么？</summary>
+            <div class="ans">主要看脊背两侧脂肪厚度、肋部圆润度、尾根凹陷深浅和毛色步态四项。秋季抓膘期侧重肋部，冬季更看脊背与尾根。牧人一般用手掌平压和侧光观察结合判断，很少单看体重。</div>
+          </details>
+          <details>
+            <summary>木桶打酥油和皮囊打酥油有什么区别？</summary>
+            <div class="ans">木桶靠上下抽打形成冲击，出油较快但对手臂力量要求高；皮囊靠摇晃滚动，节奏慢、出油率略低，但更适合小量制作和移动中使用。两者对奶温的要求都在 30 摄氏度上下。</div>
+          </details>
+          <details>
+            <summary>第一次接触牧区影像，从哪条开始看比较好？</summary>
+            <div class="ans">建议从《雪线之下：冬牧场》第 1 集入手，画面节奏清楚、叙事完整，能快速建立对转场的整体认识。如果更关心饲养细节，可以直接看《膘情日记》第三季的秋季复测片段。</div>
+          </details>
+          <details>
+            <summary>口述档案里的年份和数字可信吗？</summary>
+            <div class="ans">细节丰富但具体数字容易有偏差。可靠的做法是与同期其他讲述者、路线手绘图和后续条目交叉核对。涉及牲畜数量时，当作量级参考更合适，不宜当作精确统计。</div>
+          </details>
+          <details>
+            <summary>草场边界纠纷通常怎么协商解决？</summary>
+            <div class="ans">一般由双方认可的中间人主持，先各自出示历史使用记录，再就通行时段、牲畜数量上限达成可执行约定，并约定违约后的处理方式。协商结果往往以口头约定加书面记录的形式留存。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>牧户与观众的讨论 <em>16 条</em></h2>
+          <span class="lead">围绕具体条目与类型的真实反馈</span>
+        </div>
+        <div class="cmts">
+          <div class="cmt"><div class="who"><span class="av" style="background:#6d4a2b">阿</span><b>阿旺次仁</b><time>11-25</time></div><p>《雪线之下》第 2 集的夜宿点选位讲得很实在，背风坡加牛群自然围拢，和我家那边的做法几乎一样。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#57653f">梅</span><b>梅朵拉姆</b><time>11-25</time></div><p>膘情日记的复测数据很有用，但希望下次能把补饲前后的对比也放进去，光看第 15 天有点断层。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b3541e">老</span><b>老周看片</b><time>11-24</time></div><p>木桶打酥油那段 200 次抽打没剪掉，看得出诚意。皮囊对照片段稍短，出油率差异能再展开就好了。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#96703f">扎</span><b>扎西平措</b><time>11-24</time></div><p>口述档案 017 里的迁移路线手绘图，和我爷爷讲过的基本吻合，这种交叉印证的内容值得多做。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8b7a63">林</span><b>林间散步</b><time>11-23</time></div><p>作为城市观众，牛毛毡三遍擀压那段信息量超预期，原来晾晒要避开正午强光，之前完全没概念。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#6d4a2b">才</span><b>才让卓玛</b><time>11-23</time></div><p>奶渣晒制的风向对照很实用，西北风天翻面确实要勤一些，不然边缘先干裂。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#57653f">高</span><b>高原小马</b><time>11-22</time></div><p>草场边界那期的协商过程拍得克制，没有刻意煽情，中间人的作用讲清楚了。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b3541e">雪</span><b>雪线之下</b><time>11-21</time></div><p>第 1 集 42 公里走了 3 天，节奏偏慢但很真实。希望后续能补一集返程，看看冬窝子住进去之后的状态。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#96703f">德</span><b>德吉</b><time>11-21</time></div><p>春季接羔的字幕校订后好多了，之前温度那段的数字确实含糊，现在三档写得很清楚。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8b7a63">吴</span><b>吴老师</b><time>11-20</time></div><p>带学生看牛毛绳捻度实测，承重数据表开放下载这点很加分，课堂可以直接用。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#6d4a2b">桑</span><b>桑杰</b><time>11-19</time></div><p>冬窝子修缮那期讲的五个薄弱点，我家棚圈中了三个，帆布加固确实比纯牛粪墙省事。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#57653f">陈</span><b>陈默</b><time>11-18</time></div><p>口述类内容质量参差，有的年份明显对不上，建议都像 017 那样标注是否经过二次核对。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#b3541e">小</span><b>小羊同学</b><time>11-17</time></div><p>夏牧场水源分布图很直观，三处泉眼的位置标出来后，终于看懂为什么牛群每天换三个方位。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#96703f">洛</span><b>洛桑加措</b><time>11-16</time></div><p>牧区上学路那期拍得平实，28 公里接送的时间成本算得很细，比煽情的片子有说服力。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#8b7a63">顾</span><b>顾一鸣</b><time>11-15</time></div><p>整体节奏偏慢，有些条目重复镜头较多。不过题材难得，还是希望更新频率能稳定在每两周一次。</p></div>
+          <div class="cmt"><div class="who"><span class="av" style="background:#6d4a2b">央</span><b>央金</b><time>11-14</time></div><p>酥油出油率那段如果有不同奶温的对照表就更好了，光看画面不太好把握 30 度这个点。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>相关资讯</h2>
+          <span class="lead">近一个月的牧区影像与条目动态</span>
+        </div>
+        <div class="news">
+          <article class="nitem">
+            <img src="https://picsum.photos/seed/yak-news01/600/400" width="600" height="400" loading="lazy" alt="冬牧系列摄制完成现场">
+            <div class="nb"><time>2026-11-24</time><h3>《雪线之下：冬牧场》冬牧系列完成摄制</h3><p>21 天固定机位素材整理完毕，共 6 集，后 4 集将于 12 月上旬陆续上线。</p></div>
+          </article>
+          <article class="nitem">
+            <img src="https://picsum.photos/seed/yak-news02/600/400" width="600" height="400" loading="lazy" alt="秋季抓膘体况复测">
+            <div class="nb"><time>2026-11-22</time><h3>秋季抓膘体况复测结果公布</h3><p>同一群 23 头牛中 19 头达到过冬线，3 头需补饲，1 头建议提前出栏。</p></div>
+          </article>
+          <article class="nitem">
+            <img src="https://picsum.photos/seed/yak-news03/600/400" width="600" height="400" loading="lazy" alt="酥油手作条目数量增长">
+            <div class="nb"><time>2026-11-20</time><h3>酥油手作类条目今年增长明显</h3><p>木桶与皮囊两种打法的对照实录增加至 14 条，成为技艺类中数量最多的一支。</p></div>
+          </article>
+          <article class="nitem">
+            <img src="https://picsum.photos/seed/yak-news04/600/400" width="600" height="400" loading="lazy" alt="草场通行约定执行满季">
+            <div class="nb"><time>2026-11-18</time><h3>草场通行约定执行满一个转场季</h3><p>春季协商达成的通行时段安排，经秋季转场验证后双方同意延续至明年。</p></div>
+          </article>
+          <article class="nitem">
+            <img src="https://picsum.photos/seed/yak-news05/600/400" width="600" height="400" loading="lazy" alt="高原冬牧专题征稿启事">
+            <div class="nb"><time>2026-11-16</time><h3>「高原冬牧」专题开始征稿</h3><p>优先收录 12 月至次年 2 月的转场、棚圈与冬季饲养素材，截稿日期为 12 月 20 日。</p></div>
+          </article>
+          <article class="nitem">
+            <img src="https://picsum.photos/seed/yak-news06/600/400" width="600" height="400" loading="lazy" alt="牛毛绳承重数据开放">
+            <div class="nb"><time>2026-11-14</time><h3>牛毛绳承重数据表开放下载</h3><p>三股与四股共 12 组样本的实测数据公开，供牧具制作与教学参考使用。</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2>相关推荐</h2>
+          <span class="lead">延伸方向与具体条目</span>
+        </div>
+        <div class="relbox">
+          <div class="tagcloud">
+            <a href="/#updates">冬季转场夜宿点选择</a>
+            <a href="/#featured">牦牛体况评分四步法</a>
+            <a href="/#featured">皮囊打酥油对照</a>
+            <a href="/#featured">四股牛毛绳捻法</a>
+            <a href="/#faq">1985 年雪灾口述</a>
+            <a href="/#deep">轮牧约定与通行时段</a>
+            <a href="/#news">牧区寄宿点接送安排</a>
+            <a href="/#guide">高原拍摄季节与补给</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11 时间线 -->
+      <section class="block" id="timeline">
+        <div class="block-head">
+          <h2>牧场一年时间线</h2>
+          <span class="lead">按牧事节点排序，便于对照观看</span>
+        </div>
+        <div class="timeline">
+          <div class="tl"><time>3 月—4 月</time><b>春季接羔与产仔护理</b><p>凌晨守夜、判断难产信号、初生小牛保温，是全年最需要人手的阶段。</p></div>
+          <div class="tl"><time>5 月—6 月</time><b>剪毛与牛毛毡准备</b><p>剪毛后弹毛、擀压三遍并晾晒，牛毛绳的原料也在这一时段集中处理。</p></div>
+          <div class="tl"><time>6 月—8 月</time><b>上夏牧场与轮牧</b><p>海拔 4600 米左右的夏季牧点，牛群每天换三个方位，水源分布决定路线。</p></div>
+          <div class="tl"><time>9 月—10 月</time><b>秋季抓膘与体况复测</b><p>肋部圆润度是关键指标，膘情日记的复测数据多在这一时段采集。</p></div>
+          <div class="tl"><time>11 月—12 月</time><b>冬窝子修缮与转场准备</b><p>棚圈五处加固、驮具检查、体力弱牛单独标注，出发前一周完成。</p></div>
+          <div class="tl"><time>12 月—次年 2 月</time><b>冬牧与补饲</b><p>看脊背与尾根判断体况，补饲量与降雪窗口直接相关，也是口述档案最集中的季节。</p></div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="aside" aria-label="辅助信息">
+      <div class="card-side">
+        <h2>本周热看榜</h2>
+        <ol class="rank">
+          <li><span class="no top">1</span><div>雪线之下：冬牧场 第 2 集<span class="meta">11-25 · 纪录长片</span></div></li>
+          <li><span class="no top">2</span><div>膘情日记 第三季 第 15 天<span class="meta">11-25 · 观察系列</span></div></li>
+          <li><span class="no top">3</span><div>木桶打酥油：四十分钟全记录<span class="meta">11-20 · 技艺实录</span></div></li>
+          <li><span class="no">4</span><div>口述档案 017：1985 年那场雪<span class="meta">11-18 · 口述</span></div></li>
+          <li><span class="no">5</span><div>口述档案 018：1997 年春荒<span class="meta">11-24 · 口述</span></div></li>
+          <li><span class="no">6</span><div>牛毛毡：三遍擀压与晾晒时机<span class="meta">11-15 · 技艺实录</span></div></li>
+          <li><span class="no">7</span><div>草场边界怎么谈：春季协商实录<span class="meta">11-03 · 规则观察</span></div></li>
+          <li><span class="no">8</span><div>春季接羔：三个夜班的守候<span class="meta">11-08 · 季节纪录</span></div></li>
+        </ol>
+      </div>
+
+      <div class="card-side">
+        <h2>今日条目动态</h2>
+        <ul class="upd">
+          <li><time>今天 09:30</time><b>冬牧场 第 2 集上线</b></li>
+          <li><time>今天 08:10</time><b>膘情复测数据补更</b></li>
+          <li><time>昨天 21:10</time><b>酥油皮囊对照片段</b></li>
+          <li><time>11-24</time><b>口述档案 018 发布</b></li>
+          <li><time>11-22</time><b>牛毛绳数据表开放</b></li>
+        </ul>
+      </div>
+
+      <div class="card-side">
+        <h2>检索热词</h2>
+        <div class="tagcloud">
+          <a href="/#updates">冬季转场</a>
+          <a href="/#featured">牦牛膘情</a>
+          <a href="/#featured">打酥油</a>
+          <a href="/#featured">牛毛毡</a>
+          <a href="/#faq">口述档案</a>
+          <a href="/#deep">草场边界</a>
+          <a href="/#news">牧区教育</a>
+          <a href="/#guide">高原补给</a>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- ================= 页尾 ================= -->
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="/#top" aria-label="牦户又肥又厚 首页">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#96703f"/>
+          <path d="M12 30c0-7 4.6-12 11-12s11 5 11 12" fill="none" stroke="#f0dcc0" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M9 18c2.4-4 5-6 7.6-6.6M39 18c-2.4-4-5-6-7.6-6.6" fill="none" stroke="#f6e3c4" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="19" cy="27" r="1.7" fill="#f0dcc0"/>
+          <circle cx="29" cy="27" r="1.7" fill="#f0dcc0"/>
+          <path d="M22 33.5c1.4 1 2.8 1 4 0" fill="none" stroke="#f0dcc0" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-txt">
+          <strong>牦户又肥又厚</strong>
+          <span>Yak Herders · Plateau Archive</span>
+        </span>
+      </a>
+      <p>高原牧区影像档案，记录牧场四季、牦牛膘情、手作技艺与牧民口述。内容按季节与类别归档，便于按需检索与对照观看。</p>
+    </div>
+
+    <div class="fcol">
+      <h4>频道</h4>
+      <a href="/#updates">冬季转场影像</a>
+      <a href="/#featured">牦牛膘情观察</a>
+      <a href="/#featured">夏牧场放牧日记</a>
+      <a href="/#featured">酥油与奶食手作</a>
+      <a href="/#featured">牛毛毡与绳具</a>
+    </div>
+
+    <div class="fcol">
+      <h4>专题</h4>
+      <a href="/#faq">牧民口述档案</a>
+      <a href="/#deep">草场规则与协商</a>
+      <a href="/#news">牧区教育与通行</a>
+      <a href="/#timeline">牧场一年时间线</a>
+      <a href="/#guide">高原旅行与补给</a>
+    </div>
+
+    <div class="fcol">
+      <h4>参与</h4>
+      <a href="/#updates">投稿与征稿说明</a>
+      <a href="/#featured">条目质量标注规则</a>
+      <a href="/#comments">观众讨论</a>
+      <a href="/#related">延伸方向索引</a>
+      <a href="/#faq">常见问答</a>
+    </div>
+  </div>
+
+  <div class="foot-bottom">
+    <p>内容说明：影像条目、体况复测数据与口述记录均由摄制组与牧户共同整理，部分数字为现场估测，供参考使用。榜单与评论展示截至 2026-11-25。</p>
+    <p>© 2026 牦户又肥又厚 · 高原牧区影像档案</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('q');
+  var grid = document.getElementById('cardGrid');
+  var noResult = document.getElementById('noResult');
+  if(!input || !grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.fcard'));
+
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function filter(){
+    var q = norm(input.value);
+    var hit = 0;
+    cards.forEach(function(c){
+      var text = norm(c.getAttribute('data-key') + ' ' + c.textContent);
+      var ok = !q || text.indexOf(q) !== -1;
+      c.classList.toggle('hide', !ok);
+      if(ok) hit++;
+    });
+    if(noResult) noResult.classList.toggle('on', q !== '' && hit === 0);
+  }
+
+  input.addEventListener('input', filter);
+  input.addEventListener('search', filter);
+
+  var sub = document.getElementById('subBtn');
+  if(sub){
+    sub.addEventListener('click', function(){
+      sub.textContent = '已订阅 · 每周牧讯';
+      sub.disabled = true;
+      sub.style.opacity = '.7';
+    });
+  }
+})();
+</script>
+</body>
+                                                                 </html>
